@@ -1,4 +1,4 @@
-# Mastermind Solver Algorithms
+# Content
 
 This document provides a systematic review of the main strategies for playing the Mastermind game and some of its variants, including the well-studied Bulls and Cows game. Extensive literature review is conducted and a sample program is provided at the end.
 
