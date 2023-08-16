@@ -10,7 +10,7 @@ Der BMI gibt an, wie fett ich geworden bin. Ein Wert unter 30 wäre schön. Aber
 
 Ich baue das jetzt mal zum Hochladen auf meinen Web-Auftritt. Mal schauen, ob das klappt. Es sieht gut aus.
 
-Wie kann man Zeilenumbruch machen: --> Leerzeile, fertisch.
+Wie kann man Zeilenumbruch machen: --> Leerzeile, fertisch. Oder eben zwei Leerzeichen am Ende!  
 
 Wie kann man fett formatieren, ich glaube so: _fett_, ne das war kursiv, dann eben so:
 **fett**, und fett und kursiv geht so: _**kursivfett**_ . Naja, das ist ja alles easy-peasy.
